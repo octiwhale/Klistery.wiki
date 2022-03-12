@@ -1,1 +1,1 @@
-Welcome to the Klistery wiki!
+Welcome to Klistery! These docs cover the complete usage of Klistery.
